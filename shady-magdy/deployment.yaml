@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: java-app
-          image: shadydex1/java-app:latest
+          image: shadydex1/java-app:1-b7aaf88
           ports:
             - containerPort: 8090
           readinessProbe:
